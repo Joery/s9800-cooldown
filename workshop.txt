@@ -23,6 +23,6 @@ After you're done, save the file & restart the game for the changes to take effe
 
 [h3]Compatibility[/h3]
 
-Tested with version 0.10.2.x. Works with both new & existing saves. Doesn't disable achievements. The mod can be safely removed without breaking saves. After the existing cooldown ends, it goes back to 180 days.
+Tested with version 0.11.x. Works with both new & existing saves. Doesn't disable achievements. The mod can be safely removed without breaking saves. After the existing cooldown ends, it goes back to 180 days.
 
 Also check out my other mods [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790506341]More Starting Money[/url] & [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790507366]Real Company Names[/url].
