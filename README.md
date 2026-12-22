@@ -1,4 +1,8 @@
-# s9800-cooldown
+![Buyout & Merger Cooldown](.github/logo.png)
+
+# Buyout & Merger Cooldown
+*A mod for STONKS-9800: Stock Market Simulator*
+
 STONKS-9800 mod that reduces the cooldown between company buyouts and mergers.
 
 ## Installation
